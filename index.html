@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spriha Pandey | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top">SP</a>
+      <nav aria-label="Primary navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">UC Santa Barbara Computer Science Alum</p>
+          <h1>Spriha Pandey</h1>
+          <h2>Building thoughtful AI systems, full-stack products, and visual computing tools.</h2>
+          <p class="bio">
+            I am a UC Santa Barbara computer science alum and engineer focused on the space where
+            machine learning, product design, and production software meet. My work spans LLM-powered
+            education tools, scalable web applications, computer vision pipelines, and interactive
+            projects that make technical ideas easier to explore.
+          </p>
+          <div class="hero-actions" aria-label="Contact links">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button secondary" href="mailto:spriha.a.pandey@gmail.com">Email me</a>
+            <a class="button secondary" href="https://www.linkedin.com/in/spriha-pandey-1714432b5/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <figure class="portrait-wrap reveal">
+          <img src="assets/picture.JPG" alt="Spriha Pandey smiling in graduation regalia" />
+        </figure>
+      </section>
+
+      <section id="experience" class="experience section-band">
+        <div class="section-heading reveal reveal-slide">
+          <p class="eyebrow">Experience</p>
+          <h2>Engineering across product, AI research, and computer vision.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal reveal-left">
+            <div class="timeline-meta">
+              <span>June 2026 - Present</span>
+              <strong>Eukreate, Inc.</strong>
+            </div>
+            <div class="timeline-body">
+              <h3>Head of Engineering</h3>
+              <p>
+                Leading the product from prototype to production with a Next.js 14 and TypeScript
+                frontend, FastAPI backend, PostgreSQL persistence, Dockerized development, and worker
+                infrastructure for background processing.
+              </p>
+              <ul>
+                <li>Designed the application architecture with Tailwind, shadcn UI, SQLAlchemy, Redis, Celery, and MinIO.</li>
+                <li>Shipped full-stack features across UI components, API routes, database schemas, background jobs, and tests.</li>
+                <li>Defined early engineering workflows for pull requests, linting, typing, automated tests, and local deployment.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal reveal-left">
+            <div class="timeline-meta">
+              <span>June 2026 - Present</span>
+              <strong>Caliber Research Group</strong>
+            </div>
+            <div class="timeline-body">
+              <h3>AI Research Engineer</h3>
+              <p>
+                Designing and evaluating LLM-powered agent workflows for education, including quiz
+                generation, concept explanation, FAQ assistance, grading support, and answer validation.
+              </p>
+              <ul>
+                <li>Built automated pipelines for question generation, validation, and grading with large language models.</li>
+                <li>Engineered prompts and evaluation loops to improve quality, accuracy, and usefulness.</li>
+                <li>Studied AI safety, fairness, and educational effectiveness in programming learning environments.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal reveal-left">
+            <div class="timeline-meta">
+              <span>Sept. 2025 - Mar. 2026</span>
+              <strong>UCSB 3D Reconstruction Project</strong>
+            </div>
+            <div class="timeline-body">
+              <h3>Machine Learning Researcher</h3>
+              <p>
+                Built an end-to-end 3D reconstruction pipeline using COLMAP, PyTorch, and Octree-GS
+                to create neural scene representations from multi-view image datasets.
+              </p>
+              <ul>
+                <li>Developed preprocessing with Segment Anything Model for complex visual data.</li>
+                <li>Improved reconstruction quality with mask-guided point cloud densification.</li>
+                <li>Debugged CUDA, PyTorch, and numerical compatibility issues in a research codebase.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="projects section-band">
+        <div class="section-heading reveal reveal-slide">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected builds and demos.</h2>
+        </div>
+
+        <article class="project-showcase reveal reveal-scale">
+          <div class="media-frame">
+            <video src="assets/air-canvas-demo.mov" autoplay loop controls playsinline muted preload="auto"></video>
+          </div>
+          <div class="project-copy">
+            <p class="project-kicker">Computer Vision</p>
+            <h3>Air Canvas</h3>
+            <p>
+              Real-time drawing app that tracks an index finger through a webcam and turns motion
+              into brush strokes on a digital canvas. Built with Flask, OpenCV, NumPy, and MediaPipe,
+              with threaded camera capture, hand landmark tracking, live video/canvas feeds, gesture
+              controls for colors and brush sizes, plus save and clear actions.
+            </p>
+            <div class="project-links">
+              <a class="button secondary" href="https://github.com/sprihaapandey/air-canvas" target="_blank" rel="noreferrer">GitHub repo</a>
+            </div>
+            <div class="tag-row">
+              <span>Python</span>
+              <span>OpenCV</span>
+              <span>MediaPipe</span>
+              <span>Flask</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-showcase reverse reveal reveal-scale">
+          <div class="media-frame">
+            <video src="assets/research-recommender-demo.mov" autoplay loop controls playsinline muted preload="auto"></video>
+          </div>
+          <div class="project-copy">
+            <p class="project-kicker">AI Search</p>
+            <h3>Research Recommender</h3>
+            <p>
+              AI-powered paper discovery tool that recommends relevant arXiv research from a natural
+              language query. The backend encodes queries with Sentence-BERT, searches a FAISS vector
+              index over paper abstracts, and returns ranked paper metadata through a Flask API and
+              web search interface.
+            </p>
+            <div class="project-links">
+              <a class="button secondary" href="https://github.com/sprihaapandey/swamp-research-recommender" target="_blank" rel="noreferrer">GitHub repo</a>
+            </div>
+            <div class="tag-row">
+              <span>Sentence-BERT</span>
+              <span>FAISS</span>
+              <span>Embeddings</span>
+              <span>Flask API</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-showcase reveal reveal-scale">
+          <a class="media-frame site-preview" href="https://scrutiny-gamma.vercel.app/" target="_blank" rel="noreferrer">
+            <iframe
+              src="https://scrutiny-gamma.vercel.app/"
+              title="Scrutiny website thumbnail"
+              loading="lazy"
+              tabindex="-1"
+            ></iframe>
+            <span class="preview-label">Open Scrutiny</span>
+          </a>
+          <div class="project-copy">
+            <p class="project-kicker">Web Application</p>
+            <h3>Scrutiny</h3>
+            <p>
+              AI resume tailoring product that uploads a PDF resume, compares it against a job
+              description, and generates a tailored PDF while preserving truthful experience. Built
+              with a React/Vite frontend, FastAPI backend, Gemini-powered rewriting, PDF text
+              extraction, ReportLab PDF generation, file upload handling, and a polished drag-and-drop UI.
+            </p>
+            <div class="project-links">
+              <a class="button secondary" href="https://github.com/sprihaapandey/Scrutiny" target="_blank" rel="noreferrer">GitHub repo</a>
+              <a class="button secondary" href="https://scrutiny-gamma.vercel.app/" target="_blank" rel="noreferrer">Live site</a>
+            </div>
+            <div class="tag-row">
+              <span>React</span>
+              <span>FastAPI</span>
+              <span>Gemini API</span>
+              <span>PDF Automation</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="contact" class="contact section-band">
+        <div class="contact-inner reveal reveal-slide">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something precise, useful, and a little ambitious.</h2>
+          <div class="contact-links" aria-label="Contact links">
+            <a class="button primary" href="mailto:spriha.a.pandey@gmail.com">Email</a>
+            <a class="button secondary" href="https://www.linkedin.com/in/spriha-pandey-1714432b5/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Spriha Pandey</p>
+      <div class="footer-links">
+        <a href="mailto:spriha.a.pandey@gmail.com">spriha.a.pandey@gmail.com</a>
+        <a href="https://www.linkedin.com/in/spriha-pandey-1714432b5/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
